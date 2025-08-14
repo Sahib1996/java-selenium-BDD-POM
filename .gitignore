@@ -1,0 +1,18 @@
+﻿# Eclipse
+.project
+.classpath
+.settings/
+
+# Build outputs
+target/
+bin/
+out/
+build/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
